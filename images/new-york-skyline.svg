@@ -1,0 +1,45 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="photo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Photo-realistic background -->
+  <rect width="400" height="200" fill="url(#photo-bg)"/>
+  
+  <!-- Subtle city lights effect -->
+  <rect width="400" height="200" fill="url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzFhMWEyZSIvPgogIDxjaXJjbGUgY3g9IjUwIiBjeT0iNDAiIHI9IjEiIGZpbGw9IiNmZmQ3MDAiIG9wYWNpdHk9IjAuOCIvPgogIDxjaXJjbGUgY3g9IjEyMCIgY3k9IjYwIiByPSIxLjUiIGZpbGw9IiNmZmQ3MDAiIG9wYWNpdHk9IjAuNiIvPgogIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjgwIiByPSIyIiBmaWxsPSIjZmZkNzAwIiBvcGFjaXR5PSIwLjciLz4KICA8Y2lyY2xlIGN4PSIzMDAiIGN5PSI1MCIgcj0iMS41IiBmaWxsPSIjZmZkNzAwIiBvcGFjaXR5PSIwLjUiLz4KICA8Y2lyY2xlIGN4PSIzNTAiIGN5PSI3MCIgcj0iMSIgZmlsbD0iI2ZmZDcwMCIgb3BhY2l0eT0iMC42Ii8+Cjwvc3ZnPg==)" opacity="0.3"/>
+  
+  <!-- NYC Skyline silhouette -->
+  <path d="M0,200 L0,120 L30,120 L30,100 L50,100 L50,80 L70,80 L70,90 L90,90 L90,70 L120,70 L120,85 L140,85 L140,60 L170,60 L170,40 L200,40 L200,75 L230,75 L230,65 L250,65 L250,85 L280,85 L280,75 L310,75 L310,95 L340,95 L340,110 L370,110 L370,130 L400,130 L400,200 Z" fill="#0a0a0a" opacity="0.9"/>
+  
+  <!-- Building window lights -->
+  <rect x="35" y="105" width="2" height="3" fill="#ffd700" opacity="0.8"/>
+  <rect x="40" y="110" width="2" height="3" fill="#ffd700" opacity="0.6"/>
+  <rect x="55" y="85" width="2" height="3" fill="#ffd700" opacity="0.9"/>
+  <rect x="60" y="90" width="2" height="3" fill="#ffd700" opacity="0.7"/>
+  <rect x="75" y="95" width="2" height="3" fill="#ffd700" opacity="0.8"/>
+  <rect x="95" y="75" width="2" height="3" fill="#ffd700" opacity="0.9"/>
+  <rect x="100" y="80" width="2" height="3" fill="#ffd700" opacity="0.6"/>
+  <rect x="125" y="90" width="2" height="3" fill="#ffd700" opacity="0.8"/>
+  <rect x="145" y="65" width="2" height="3" fill="#ffd700" opacity="0.9"/>
+  <rect x="150" y="70" width="2" height="3" fill="#ffd700" opacity="0.7"/>
+  <rect x="175" y="45" width="2" height="3" fill="#ffd700" opacity="0.9"/>
+  <rect x="180" y="50" width="2" height="3" fill="#ffd700" opacity="0.8"/>
+  <rect x="205" y="80" width="2" height="3" fill="#ffd700" opacity="0.7"/>
+  <rect x="235" y="70" width="2" height="3" fill="#ffd700" opacity="0.8"/>
+  <rect x="255" y="90" width="2" height="3" fill="#ffd700" opacity="0.6"/>
+  <rect x="285" y="80" width="2" height="3" fill="#ffd700" opacity="0.9"/>
+  <rect x="315" y="100" width="2" height="3" fill="#ffd700" opacity="0.7"/>
+  <rect x="345" y="115" width="2" height="3" fill="#ffd700" opacity="0.8"/>
+  
+  <!-- Atmospheric fog/haze effect -->
+  <rect width="400" height="200" fill="url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZm9nIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiNmZmZmZmY7c3RvcC1vcGFjaXR5OjAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iODAlIiBzdHlsZT0ic3RvcC1jb2xvcjojZmZmZmZmO3N0b3Atb3BhY2l0eTowLjEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0idXJsKCNmb2cpIi8+Cjwvc3ZnPg==)" opacity="0.3"/>
+  
+  <!-- Clean text overlay -->
+  <rect x="0" y="160" width="400" height="40" fill="rgba(0,0,0,0.7)"/>
+  <text x="200" y="178" text-anchor="middle" fill="white" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">New York City</text>
+  <text x="200" y="192" text-anchor="middle" fill="white" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" opacity="0.8">The city that never sleeps</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ocean-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#40E0D0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#008B8B;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:0.6" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Photo-realistic ocean/sky gradient -->
+  <rect width="400" height="200" fill="url(#ocean-sky)"/>
+  
+  <!-- Sun with natural glow -->
+  <circle cx="350" cy="60" r="25" fill="url(#sun)"/>
+  <circle cx="350" cy="60" r="35" fill="#FFFF00" opacity="0.2"/>
+  
+  <!-- Ocean surface with realistic reflection -->
+  <ellipse cx="200" cy="140" rx="400" ry="20" fill="#4682B4" opacity="0.6"/>
+  <ellipse cx="200" cy="145" rx="380" ry="15" fill="#5F9EA0" opacity="0.4"/>
+  <ellipse cx="200" cy="150" rx="360" ry="10" fill="#B0E0E6" opacity="0.3"/>
+  
+  <!-- Beach sand realistic gradient -->
+  <ellipse cx="200" cy="180" rx="400" ry="20" fill="#F4A460" opacity="0.8"/>
+  <rect x="0" y="170" width="400" height="30" fill="#DEB887" opacity="0.7"/>
+  
+  <!-- Photographic cloud formations -->
+  <ellipse cx="100" cy="40" rx="30" ry="12" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="120" cy="50" rx="20" ry="8" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="80" cy="55" rx="15" ry="6" fill="#FFFFFF" opacity="0.6"/>
+  
+  <ellipse cx="250" cy="35" rx="25" ry="10" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="270" cy="45" rx="18" ry="7" fill="#FFFFFF" opacity="0.8"/>
+  
+  <!-- Minimalist Art Deco buildings silhouette -->
+  <path d="M280,120 L285,120 L285,100 L290,100 L290,95 L295,95 L295,105 L300,105 L300,85 L310,85 L310,90 L315,90 L315,110 L320,110 L320,115 L330,115 L330,120 L400,120 L400,140 L280,140 Z" fill="#FF1493" opacity="0.4"/>
+  
+  <!-- Simple palm tree silhouettes -->
+  <g transform="translate(80,160)">
+    <rect x="-2" y="-40" width="4" height="40" fill="#8B4513" opacity="0.8"/>
+    <ellipse cx="-12" cy="-35" rx="15" ry="5" fill="#228B22" opacity="0.7" transform="rotate(-30)"/>
+    <ellipse cx="12" cy="-35" rx="15" ry="5" fill="#228B22" opacity="0.7" transform="rotate(30)"/>
+    <ellipse cx="0" cy="-40" rx="18" ry="6" fill="#32CD32" opacity="0.8"/>
+  </g>
+  
+  <g transform="translate(320,165)">
+    <rect x="-1.5" y="-30" width="3" height="30" fill="#8B4513" opacity="0.8"/>
+    <ellipse cx="-10" cy="-25" rx="12" ry="4" fill="#228B22" opacity="0.7" transform="rotate(-35)"/>
+    <ellipse cx="10" cy="-25" rx="12" ry="4" fill="#228B22" opacity="0.7" transform="rotate(35)"/>
+    <ellipse cx="0" cy="-30" rx="14" ry="5" fill="#32CD32" opacity="0.8"/>
+  </g>
+  
+  <!-- Subtle beach details -->
+  <circle cx="150" cy="175" r="8" fill="#FF6B6B" opacity="0.6"/>
+  <rect x="149" y="175" width="2" height="8" fill="#8B4513" opacity="0.8"/>
+  
+  <!-- Modern clean text overlay -->
+  <rect x="0" y="160" width="400" height="40" fill="rgba(0,0,0,0.6)"/>
+  <text x="200" y="178" text-anchor="middle" fill="white" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">Miami Beach</text>
+  <text x="200" y="192" text-anchor="middle" fill="white" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" opacity="0.8">Tropical paradise awaits</text>
+</svg>
